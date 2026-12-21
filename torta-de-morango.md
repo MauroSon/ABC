@@ -1,6 +1,6 @@
-# Torta de Mirtilo (Blueberry Pie)
+# Torta de Morango (Strawberry Pie)
 
-Torta clássica de massa dupla com recheio suculento de mirtilos, levemente adocicado e com toque cítrico de limão. A crosta amanteigada e quebradiça contrasta com o recheio denso e vibrante — perfeita para o café da tarde ou a sobremesa do domingo.
+Torta clássica de massa dupla com recheio suculento de morangos, levemente adocicado e com toque cítrico de limão. A crosta amanteigada e quebradiça contrasta com o recheio denso e vibrante — perfeita para o café da tarde ou a sobremesa do domingo.
 
 ## Informações Práticas
 
@@ -22,9 +22,9 @@ Torta clássica de massa dupla com recheio suculento de mirtilos, levemente adoc
 
 ### Recheio
 
-- 500 g de mirtilos (frescos ou congelados — cerca de 4 xícaras)
+- 500 g de morangos (frescos ou congelados — cerca de 4 xícaras), lavados, sem as folhas e cortados em metades ou fatias grossas
 - ½ xícara de açúcar (100 g)
-- 3 colheres de sopa de amido de milho (maisena)
+- 4 colheres de sopa de amido de milho (maisena) — os morangos soltam bastante líquido
 - 1 colher de sopa de suco de limão
 - ¼ colher de chá de canela em pó (opcional)
 - 1 pitada de sal
@@ -38,7 +38,7 @@ Torta clássica de massa dupla com recheio suculento de mirtilos, levemente adoc
 
 1. **Prepare a massa:** em uma tigela grande, misture a farinha, o açúcar e o sal. Incorpore a manteiga gelada com a ponta dos dedos ou um cortador de massa até formar migalhas do tamanho de ervilhas. Adicione a água gelada, 1 colher por vez, até a massa se unir quando apertada. Divida em duas porções (uma ligeiramente maior para a base), embrulhe em filme plástico e refrigerar por **no mínimo 30 minutos**.
 
-2. **Prepare o recheio:** em uma tigela grande, misture delicadamente os mirtilos com o açúcar, o amido de milho, o suco de limão, a canela (se usar) e a pitada de sal. Deixe descansar por 10 minutos enquanto monta a base.
+2. **Prepare o recheio:** em uma tigela grande, misture delicadamente os morangos com o açúcar, o amido de milho, o suco de limão, a canela (se usar) e a pitada de sal. Deixe descansar por 10 minutos enquanto monta a base.
 
 3. **Monte a torta:** abra a porção maior da massa em um círculo de ~30 cm e forre o fundo e as laterais da forma. Despeje o recheio (com todo o líquido formado) e distribua os cubinhos de manteiga por cima, se desejar. Abra a segunda porção e cubra a torta — inteira com 3–4 cortes no centro para o vapor escapar, ou cortada em tiras para fazer um trançado. Vede as bordas pressando e fazendo pregas, pincele com a gema batida e polvilhe açúcar, se quiser.
 
@@ -48,8 +48,8 @@ Torta clássica de massa dupla com recheio suculento de mirtilos, levemente adoc
 
 ## Dicas e Variações
 
-- **Mirtilo congelado:** use direto do freezer, sem descongelar, e acrescente **+5–10 minutos** de forno. Adicione 1 colher de sopa extra de maisena para compensar a água liberada.
-- **Massa molhada:** o vilão é o excesso de líquido. Use água gelada aos poucos e não trabalhe demais a massa — o amido de milho do recheio também garante que ela não fique encharcada.
+- **Morango congelado:** use direto do freezer, sem descongelar, e acrescente **+5–10 minutos** de forno. Adicione 1 colher de sopa extra de maisena para compensar a água liberada.
+- **Massa molhada:** o vilão é o excesso de líquido. Use água gelada aos poucos e não trabalhe demais a massa — como o morango é muito suculento, o amido de milho do recheio é essencial para que ela não fique encharcada.
 - **Variação com crumble:** em vez da tampa de massa, cubra o recheio com uma farofa de ½ xícara de farinha, ½ xícara de açúcar mascavo e 100 g de manteiga gelada em migalhas. Asse pelo mesmo tempo.
 - **Toque de sabor:** raspas de limão-siciliano ou um fio de extrato de baunilha no recheio elevam o sabor.
 
